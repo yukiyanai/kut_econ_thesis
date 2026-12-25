@@ -126,7 +126,7 @@ $if(highlighting-macros)$
 $endif$
 
 $if(title)$
-  \title{\vspace{-28pt}{\Large\gtfamily\bfseries $title$}$if(thanks)$\thanks{$thanks$}$endif$}
+  \title{\vspace{-28pt}{\Large\gtfamily\bfseries $title$}}
 $endif$
 $if(subtitle)$
   \usepackage{etoolbox}
@@ -214,5 +214,13 @@ $body$
 
 \bibliographystyle{jecon}
 \bibliography{myrefs}
+
+$if(thanks)$
+\vspace{8truemm}
+\noindent
+\textbf{\Large 謝辞}
+
+$thanks$
+$endif$
 
 \end{document}
